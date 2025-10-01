@@ -1,0 +1,23 @@
+.progress-container {
+  width: 100%;
+  background-color: #eee;
+  border-radius: 8px;
+  margin: 20px 0;
+  position: relative;
+  height: 20px;
+}
+
+.progress-bar {
+  height: 100%;
+  background-color: hsl(25, 97%, 53%);
+  border-radius: 8px;
+  transition: width 0.3s ease-in-out;
+}
+
+.progress-container span {
+  position: absolute;
+  top: -25px;
+  left: 0;
+  font-size: 14px;
+  color: #333;
+}

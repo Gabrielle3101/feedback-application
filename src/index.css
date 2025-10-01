@@ -1,0 +1,159 @@
+
+
+:root {
+  --Orange-500: hsl(25, 97%, 53%);
+  --White: hsl(0, 100%, 100%);
+  --Grey-500: hsl(217, 12%, 63%);
+  --Grey-900: hsl(213, 19%, 18%);
+  --Grey-950: hsl(216, 12%, 8%);
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Overpass', sans-serif;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+body {
+  background-color: var(--Grey-950);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background-color: var(--Grey-900);
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  padding: 20px;
+  color: var(--White);
+  width: 500px;
+}
+
+label {
+  font-size: 1rem;
+}
+
+.text-input {
+  width: 100%;
+  background: none;
+  border: 1px solid var(--Grey-500);
+  padding: 15px;
+  border-radius: 10px;
+  outline: none;
+  color: var(--White);
+  margin: 10px 0 35px 0;
+  font-size: 1.2rem;
+}
+
+.text-input::placeholder{
+  color: var(--Grey-500);
+}
+
+.submit {
+  background-color: var(--Orange-500);
+  width: 100%;
+  border: none;
+  border-radius: 30px;
+  padding: 15px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: var(--Grey-950);
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.submit:hover{
+  background-color: var(--White);
+  color: var(--Orange-500);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.btns {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.btns button {
+  background-color: #ffffff15;
+  border-radius: 50%;
+  border: none;
+  outline: none;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  color: var(--White);
+}
+
+.btns button:hover {
+  background-color: var(--Grey-950);
+  color: var(--White);
+}
+
+.btns button:active, .btns button::selection, .btns button:focus {
+  background-color: var(--White);
+  color: var(--Orange-500);
+}
+
+textarea {
+  background: none;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  padding: 15px;
+  color: var(--White);
+  font-size: 1rem;
+}
+
+textarea:focus {
+  border: 1px solid var(--Orange-500);
+  outline: none;
+}
+
+.char-count {
+  font-size: 14px;
+  color: var(--Grey-500);
+  margin-bottom: 15px;
+}
+
+.title {
+  color: var(--Grey-500);
+  font-weight: bold;
+}
+
+ul {
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
+
+.tags {
+  margin-bottom: 10px;
+}
+
+span {
+  text-align: center;
+}
+
+@media only screen and (max-width:550px) {
+  .container {
+    width: 350px;
+  }
+}
+
+@media only screen and (max-width:400px) {
+  .container {
+    width: 300px;
+  }
+}
